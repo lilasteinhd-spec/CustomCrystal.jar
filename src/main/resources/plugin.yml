@@ -1,0 +1,15 @@
+name: CustomCrystal
+version: '${project.version}'
+main: de.customcrystal.CustomCrystalPlugin
+api-version: '26.2'
+description: Ersetzt das Crafting-Rezept für End Crystals
+
+commands:
+  customcrystal:
+    description: CustomCrystal verwalten
+    usage: "/customcrystal reload"
+
+permissions:
+  customcrystal.admin:
+    description: Erlaubt /customcrystal reload
+    default: op

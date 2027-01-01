@@ -1,0 +1,17 @@
+# ===== CustomCrystal =====
+# Nach Änderungen: /customcrystal reload
+#
+# Festes Muster (D = Diamant, B = custom-block, M = center-item):
+#   D B D
+#   B M B
+#   D B D
+# Jedes Feld verbraucht genau 1 Item. Ergebnis: immer 1 End Crystal.
+
+# Die vier Felder oben, unten, links und rechts
+custom-block: OBSIDIAN
+
+# Das Feld in der Mitte
+center-item: ENDER_PEARL
+
+# true = Items mit eigenem Modell oder Plugin-Daten werden nicht verbraucht
+block-custom-items: true
